@@ -20,4 +20,4 @@ This semester I'm on a student team working with a Unitree Go2 robot dog. The go
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anagh-aggarwal)
+[aggarwalanagh21@gmail.com](mailto:aggarwalanagh21@gmail.com) | [LinkedIn](https://www.linkedin.com/in/anagh-aggarwal)
