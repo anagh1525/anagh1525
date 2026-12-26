@@ -1,19 +1,19 @@
 # Anagh Aggarwal
 
-I'm an MSc Computer Science student at Leibniz Universität Hannover, working mainly on computer vision and machine learning, with a growing interest in robotics.
+I'm an MSc Computer Science student at Leibniz Universität Hannover. I'm interested in computer vision, machine learning and robotics.
 
 ## Current project
 
-**Football retrieval with a Unitree Go2 robot dog** (team project, since October 2026)
+Football retrieval with a Unitree Go2 robot dog (team project, since October 2026)
 
-The goal is for the robot to find a football and bring it to a person. I'm responsible for **hyperparameter tuning and post-training**.
+The goal is for the robot to find a football and bring it to a person. I'm responsible for hyperparameter tuning and post-training.
 
 ## Background
 
-- **MSc Computer Science**, Leibniz Universität Hannover, since October 2026. Current modules: Deep Learning Foundations, Interpretable Machine Learning, Introduction to NLP and an AutoML lab.
-- **Founder and developer, SpaceBlend**, 2025 to 2026. Built and launched a property platform with React, Next.js and Node.js.
-- **Machine learning intern, ISSA, DRDO** (Indian defence research), summer 2024. Compared regression models for house prices and built a Flask app to try them out.
-- **BTech Computer Science and Engineering**, Vellore Institute of Technology, 2021 to 2025.
+- MSc Computer Science, Leibniz Universität Hannover, since October 2026. Current modules: Deep Learning Foundations, Interpretable Machine Learning, Introduction to NLP and an AutoML lab.
+- Founder and developer, SpaceBlend, 2025 to 2026. Built and launched a property platform with React, Next.js and Node.js.
+- Machine learning intern, ISSA, DRDO (Indian defence research), summer 2024. Compared regression models for house prices and built a Flask app to try them out.
+- BTech Computer Science and Engineering, Vellore Institute of Technology, 2021 to 2025.
 
 ## Selected work
 
@@ -24,12 +24,12 @@ The goal is for the robot to find a football and bring it to a person. I'm respo
 
 ## Tools
 
-- **Machine learning and vision:** Python, scikit-learn, TensorFlow/Keras, OpenCV
-- **Data:** pandas, NumPy, Matplotlib, SQL
-- **Web:** Flask, React, Next.js, Node.js
-- **Learning now:** reinforcement learning, OmniVLA, Unitree Go2
+- Machine learning and vision: Python, scikit-learn, TensorFlow/Keras, OpenCV
+- Data: pandas, NumPy, Matplotlib, SQL
+- Web: Flask, React, Next.js, Node.js
+- Learning now: reinforcement learning, OmniVLA, Unitree Go2
 
-**Languages:** English (C1), Hindi (native), German (A1, learning)
+Languages: English (C1), Hindi (native), German (A1, learning)
 
 ## Contact
 
