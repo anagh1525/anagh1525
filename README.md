@@ -1,6 +1,6 @@
 # Anagh Aggarwal
 
-I'm an MSc Computer Science student at Leibniz Universität Hannover. I'm interested in computer vision, machine learning and robotics.
+I'm an MSc Computer Science student at Leibniz Universität Hannover. I'm interested in machine learning, robotics and computer vision.
 
 ## Current project
 
