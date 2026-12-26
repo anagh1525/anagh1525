@@ -2,7 +2,11 @@
 
 I'm an MSc Computer Science student at Leibniz Universität Hannover, working mainly on computer vision and machine learning, with a growing interest in robotics.
 
-This semester I'm on a student team working with a Unitree Go2 robot dog. The goal is for it to find a football and bring it to a person. I'm responsible for hyperparameter tuning and post-training.
+## Current project
+
+**Football retrieval with a Unitree Go2 robot dog** (team project, since October 2026)
+
+The goal is for the robot to find a football and bring it to a person. I'm responsible for **hyperparameter tuning and post-training**.
 
 ## Background
 
