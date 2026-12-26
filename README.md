@@ -1,16 +1,23 @@
-## Hi there 👋
+# Anagh Aggarwal
 
-<!--
-**anagh1525/anagh1525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Computer Science student at Leibniz Universität Hannover, working mainly on computer vision and machine learning, with a growing interest in robotics.
 
-Here are some ideas to get you started:
+This semester I'm on a student team working with a Unitree Go2 robot dog. The goal is for it to find a football and bring it to a person. I'm responsible for hyperparameter tuning and post-training.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it is |
+|---|---|
+| [Sign language detection](https://github.com/anagh1525/Sign-Language-Detection) | Webcam prototype that classifies five signs with a small CNN. Individual project. |
+| [Ebola classification study](https://github.com/anagh1525/eboladiagnosis) | Compares six classifiers on 500 synthetic patient records. Team bachelor's project; I was responsible for model training. |
+
+## Tools
+
+- **Machine learning and vision:** Python, scikit-learn, TensorFlow/Keras, OpenCV
+- **Data:** pandas, NumPy, Matplotlib, SQL
+- **Web:** Flask, React, Next.js, Node.js
+- **Learning now:** reinforcement learning, OmniVLA, Unitree Go2
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/anagh-aggarwal)
